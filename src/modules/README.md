@@ -1,0 +1,193 @@
+# Snap Modules
+
+Автоматически извлеченные модули из исходных файлов.
+
+## Классы
+
+- **ADT_SlotMorph** - `blocks\ADT_SlotMorph.js`
+- **AdvancedColorPickerMorph** - `paint\AdvancedColorPickerMorph.js`
+- **AlignmentMorph** - `widgets\AlignmentMorph.js`
+- **Animations** - `morphic\Animation.js`
+- **ArgLabelMorph** - `blocks\ArgLabelMorph.js`
+- **ArgMorph** - `blocks\ArgMorph.js`
+- **ArrowMorph** - `blocks\ArrowMorph.js`
+- **BlinkerMorph** - `morphic\BlinkerMorph.js`
+- **BlockDialogMorph** - `byob\BlockDialogMorph.js`
+- **BlockEditorMorph** - `byob\BlockEditorMorph.js`
+- **BlockExportDialogMorph** - `byob\BlockExportDialogMorph.js`
+- **BlockHighlightMorph** - `blocks\BlockHighlightMorph.js`
+- **BlockImportDialogMorph** - `byob\BlockImportDialogMorph.js`
+- **BlockInputFragmentMorph** - `byob\BlockInputFragmentMorph.js`
+- **BlockLabelFragmentMorph** - `byob\BlockLabelFragmentMorph.js`
+- **BlockLabelMorph** - `blocks\BlockLabelMorph.js`
+- **BlockLabelPlaceHolderMorph** - `byob\BlockLabelPlaceHolderMorph.js`
+- **BlockMorph** - `blocks\BlockMorph.js`
+- **BlockRemovalDialogMorph** - `byob\BlockRemovalDialogMorph.js`
+- **BlockSymbolMorph** - `blocks\BlockSymbolMorph.js`
+- **BlockVisibilityDialogMorph** - `byob\BlockVisibilityDialogMorph.js`
+- **BooleanSlotMorph** - `blocks\BooleanSlotMorph.js`
+- **BouncerMorph** - `morphic\BouncerMorph.js`
+- **BoxMorph** - `morphic\BoxMorph.js`
+- **CSlotMorph** - `blocks\CSlotMorph.js`
+- **CamSnapshotDialogMorph** - `gui\CamSnapshotDialogMorph.js`
+- **CellMorph** - `objects\CellMorph.js`
+- **CircleBoxMorph** - `morphic\CircleBoxMorph.js`
+- **ColorPaletteMorph** - `morphic\ColorPaletteMorph.js`
+- **ColorPickerMorph** - `morphic\ColorPickerMorph.js`
+- **ColorSlotMorph** - `blocks\ColorSlotMorph.js`
+- **Colors** - `morphic\Colors.js`
+- **CommandBlockMorph** - `blocks\CommandBlockMorph.js`
+- **CommandSlotMorph** - `blocks\CommandSlotMorph.js`
+- **CommentMorph** - `blocks\CommentMorph.js`
+- **CostumeEditorMorph** - `objects\CostumeEditorMorph.js`
+- **CostumeIconMorph** - `gui\CostumeIconMorph.js`
+- **CursorMorph** - `morphic\CursorMorph.js`
+- **CustomCommandBlockMorph** - `byob\CustomCommandBlockMorph.js`
+- **CustomCommandBlockMorph accessing slots by their name** - `byob\CustomCommandBlockMorph accessing slots by their name.js`
+- **CustomCommandBlockMorph events** - `byob\CustomCommandBlockMorph event.js`
+- **CustomHatBlockMorph** - `byob\CustomHatBlockMorph.js`
+- **CustomReporterBlockMorph** - `byob\CustomReporterBlockMorph.js`
+- **DialMorph** - `morphic\DialMorph.js`
+- **DialogBoxMorph** - `widgets\DialogBoxMorph.js`
+- **FrameMorph** - `morphic\FrameMorph.js`
+- **GrayPaletteMorph** - `morphic\GrayPaletteMorph.js`
+- **HandMorph** - `morphic\HandMorph.js`
+- **HandleMorph** - `morphic\HandleMorph.js`
+- **HatBlockMorph** - `blocks\HatBlockMorph.js`
+- **IDE_Morph** - `gui\IDE_Morph.js`
+- **InputFieldMorph** - `widgets\InputFieldMorph.js`
+- **InputSlotDialogMorph** - `byob\InputSlotDialogMorph.js`
+- **InputSlotMorph** - `blocks\InputSlotMorph.js`
+- **InputSlotStringMorph** - `blocks\InputSlotStringMorph.js`
+- **InputSlotTextMorph** - `blocks\InputSlotTextMorph.js`
+- **InspectorMorph** - `morphic\InspectorMorph.js`
+- **JaggedBlockMorph** - `byob\JaggedBlockMorph.js`
+- **JukeboxMorph** - `gui\JukeboxMorph.js`
+- **LibraryImportDialogMorph** - `gui\LibraryImportDialogMorph.js`
+- **ListMorph** - `morphic\ListMorph.js`
+- **ListWatcherMorph** - `lists\ListWatcherMorph.js`
+- **MenuItemMorph** - `morphic\MenuItemMorph.js`
+- **MenuMorph** - `morphic\MenuMorph.js`
+- **Morphs** - `morphic\Morph.js`
+- **MouseSensorMorph** - `morphic\MouseSensorMorph.js`
+- **MultiArgMorph** - `blocks\MultiArgMorph.js`
+- **Nodes** - `morphic\Node.js`
+- **PaintCanvasMorph** - `paint\PaintCanvasMorph.js`
+- **PaintEditorMorph** - `paint\PaintEditorMorph.js`
+- **PaletteHandleMorph** - `gui\PaletteHandleMorph.js`
+- **PenMorph** - `morphic\PenMorph.js`
+- **PianoKeyMorph** - `widgets\PianoKeyMorph.js`
+- **PianoMenuMorph** - `widgets\PianoMenuMorph.js`
+- **Points** - `morphic\Point.js`
+- **ProjectDialogMorph** - `gui\ProjectDialogMorph.js`
+- **ProjectRecoveryDialogMorph** - `gui\ProjectRecoveryDialogMorph.js`
+- **PrototypeHatBlockMorph** - `byob\PrototypeHatBlockMorph.js`
+- **PushButtonMorph** - `widgets\PushButtonMorph.js`
+- **Rectangles** - `morphic\Rectangle.js`
+- **ReporterBlockMorph** - `blocks\ReporterBlockMorph.js`
+- **ReporterSlotMorph** - `blocks\ReporterSlotMorph.js`
+- **RingCommandSlotMorph** - `blocks\RingCommandSlotMorph.js`
+- **RingMorph** - `blocks\RingMorph.js`
+- **RingReporterSlotMorph** - `blocks\RingReporterSlotMorph.js`
+- **SceneAlbumMorph** - `gui\SceneAlbumMorph.js`
+- **SceneIconMorph** - `gui\SceneIconMorph.js`
+- **ScriptFocusMorph** - `blocks\ScriptFocusMorph.js`
+- **ScriptsMorph** - `blocks\ScriptsMorph.js`
+- **ScrollFrameMorph** - `morphic\ScrollFrameMorph.js`
+- **ShadowMorph** - `morphic\ShadowMorph.js`
+- **SliderButtonMorph** - `morphic\SliderButtonMorph.js`
+- **SliderMorph** - `morphic\SliderMorph.js`
+- **SoundIconMorph** - `gui\SoundIconMorph.js`
+- **SoundRecorderDialogMorph** - `gui\SoundRecorderDialogMorph.js`
+- **SpeechBubbleMorph** - `morphic\SpeechBubbleMorph.js`
+- **SpriteBubbleMorph** - `objects\SpriteBubbleMorph.js`
+- **SpriteHighlightMorph** - `objects\SpriteHighlightMorph.js`
+- **SpriteIconMorph** - `gui\SpriteIconMorph.js`
+- **SpriteMorph** - `objects\SpriteMorph.js`
+- **StageBubbleMorph** - `objects\StageBubbleMorph.js`
+- **StageHandleMorph** - `gui\StageHandleMorph.js`
+- **StageMorph** - `objects\StageMorph.js`
+- **StagePickerItemMorph** - `objects\StagePickerItemMorph.js`
+- **StagePickerMorph** - `objects\StagePickerMorph.js`
+- **StagePrompterMorph** - `objects\StagePrompterMorph.js`
+- **StringFieldMorph** - `morphic\StringFieldMorph.js`
+- **StringMorph** - `morphic\StringMorph.js`
+- **SymbolMorph** - `symbols\SymbolMorph.js`
+- **SyntaxElementMorph** - `blocks\SyntaxElementMorph.js`
+- **TabMorph** - `widgets\TabMorph.js`
+- **TableCellMorph** - `tables\TableCellMorph.js`
+- **TableFrameMorph** - `tables\TableFrameMorph.js`
+- **TableMorph** - `tables\TableMorph.js`
+- **TemplateSlotMorph** - `blocks\TemplateSlotMorph.js`
+- **TextMorph** - `morphic\TextMorph.js`
+- **TextSlotMorph** - `blocks\TextSlotMorph.js`
+- **ToggleButtonMorph** - `widgets\ToggleButtonMorph.js`
+- **ToggleElementMorph** - `widgets\ToggleElementMorph.js`
+- **ToggleMorph** - `widgets\ToggleMorph.js`
+- **TriggerMorph** - `morphic\TriggerMorph.js`
+- **TurtleIconMorph** - `gui\TurtleIconMorph.js`
+- **VariableDialogMorph** - `byob\VariableDialogMorph.js`
+- **VectorPaintCanvasMorph** - `sketch\VectorPaintCanvasMorph.js`
+- **WardrobeMorph** - `gui\WardrobeMorph.js`
+- **WatcherMorph** - `objects\WatcherMorph.js`
+- **WorldMorph** - `morphic\WorldMorph.js`
+
+## Утилиты
+
+- **FunctionSlotMorph** - `blocks\functionslotmorph.js`
+- **Global Functions** - `morphic\global_functions.js`
+- **Global settings** - `cloud\global_settings.js`
+- **Global settings** - `extensions\global_settings.js`
+- **Global settings** - `lists\global_settings.js`
+- **Global settings** - `locale\global_settings.js`
+- **Global settings** - `morphic\global_settings.js`
+- **Global settings** - `tables\global_settings.js`
+- **Global settings** - `widgets\global_settings.js`
+- **Retina Display Support** - `morphic\retina_display_support.js`
+
+## Другие модули
+
+- **BlockLabelFragment** - `byob\blocklabelfragment.js`
+- **Cloud** - `cloud\cloud.js`
+- **Context** - `threads\context.js`
+- **Costume** - `objects\costume.js`
+- **CustomBlockDefinition** - `byob\customblockdefinition.js`
+- **Full file** - `embroider\embroider.js`
+- **Full file** - `FileSaver.min\FileSaver.min.js`
+- **Full file** - `sha512\sha512.js`
+- **Full file** - `ypr\ypr.js`
+- **Global stuff** - `api\global_stuff.js`
+- **Global stuff** - `blocks\global_stuff.js`
+- **Global stuff** - `byob\global_stuff.js`
+- **Global stuff** - `gui\global_stuff.js`
+- **Global stuff** - `maps\global_stuff.js`
+- **Global stuff** - `objects\global_stuff.js`
+- **Global stuff** - `paint\global_stuff.js`
+- **Global stuff** - `santa\global_stuff.js`
+- **Global stuff** - `scenes\global_stuff.js`
+- **Global stuff** - `store\global_stuff.js`
+- **Global stuff** - `symbols\global_stuff.js`
+- **Global stuff** - `threads\global_stuff.js`
+- **Global stuff** - `video\global_stuff.js`
+- **Global stuff** - `xml\global_stuff.js`
+- **InputList** - `threads\inputlist.js`
+- **JSCompiler** - `threads\jscompiler.js`
+- **List** - `lists\list.js`
+- **Localizer** - `locale\localizer.js`
+- **Microphone** - `objects\microphone.js`
+- **Note** - `objects\note.js`
+- **Process** - `threads\process.js`
+- **Projecct** - `scenes\projecct.js`
+- **ReadStream** - `xml\readstream.js`
+- **SVG_Costume** - `objects\svg_costume.js`
+- **Scene** - `scenes\scene.js`
+- **SnapSerializer** - `store\snapserializer.js`
+- **Sound** - `objects\sound.js`
+- **Table** - `tables\table.js`
+- **ThreadManager** - `threads\threadmanager.js`
+- **Variable** - `threads\variable.js`
+- **VariableFrame** - `threads\variableframe.js`
+- **VideoMotion** - `video\videomotion.js`
+- **WorldMap** - `maps\worldmap.js`
+- **XML_Element** - `xml\xml_element.js`
+- **XML_Serializer** - `store\xml_serializer.js`

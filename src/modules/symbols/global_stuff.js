@@ -1,0 +1,5 @@
+// Global stuff ////////////////////////////////////////////////////////
+
+modules.symbols = '2026-February-13';
+
+var SymbolMorph;
