@@ -285,3 +285,5 @@ Color.prototype.solid = function () {
         this.b
     );
 };
+
+export { Color };

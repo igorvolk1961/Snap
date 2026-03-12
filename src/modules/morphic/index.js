@@ -1,4 +1,4 @@
-// Index for morphic
+"// Index for morphic
 
 export { Animation } from "./Animation.js";
 export { BlinkerMorph } from "./BlinkerMorph.js";
@@ -37,3 +37,5 @@ export { WorldMorph } from "./WorldMorph.js";
 export * from "./global_functions.js";
 export * from "./global_settings.js";
 export * from "./retina_display_support.js";
+
+export * from "./browser_mocks.js";

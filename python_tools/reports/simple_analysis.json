@@ -1,0 +1,1130 @@
+{
+  "total_modules": 26,
+  "completed": [],
+  "incomplete": [
+    {
+      "name": "api",
+      "stats": {
+        "name": "api",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [],
+        "other_files": [
+          "global_stuff.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "blocks",
+      "stats": {
+        "name": "blocks",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [
+          "ADT_SlotMorph",
+          "ArgLabelMorph",
+          "ArgMorph",
+          "ArrowMorph",
+          "BlockHighlightMorph",
+          "BlockLabelMorph",
+          "BlockMorph",
+          "BlockSymbolMorph",
+          "BooleanSlotMorph",
+          "ColorSlotMorph",
+          "CommandBlockMorph",
+          "CommandSlotMorph",
+          "CommentMorph",
+          "CSlotMorph",
+          "HatBlockMorph",
+          "InputSlotMorph",
+          "InputSlotStringMorph",
+          "InputSlotTextMorph",
+          "MultiArgMorph",
+          "ReporterBlockMorph",
+          "ReporterSlotMorph",
+          "RingCommandSlotMorph",
+          "RingMorph",
+          "RingReporterSlotMorph",
+          "ScriptFocusMorph",
+          "ScriptsMorph",
+          "SyntaxElementMorph",
+          "TemplateSlotMorph",
+          "TextSlotMorph"
+        ],
+        "other_files": [
+          "functionslotmorph.js",
+          "global_stuff.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "byob",
+      "stats": {
+        "name": "byob",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [
+          "BlockDialogMorph",
+          "BlockEditorMorph",
+          "BlockExportDialogMorph",
+          "BlockImportDialogMorph",
+          "BlockInputFragmentMorph",
+          "BlockLabelFragmentMorph",
+          "BlockLabelPlaceHolderMorph",
+          "BlockRemovalDialogMorph",
+          "BlockVisibilityDialogMorph",
+          "CustomCommandBlockMorph accessing slots by their name",
+          "CustomCommandBlockMorph event",
+          "CustomCommandBlockMorph",
+          "CustomHatBlockMorph",
+          "CustomReporterBlockMorph",
+          "InputSlotDialogMorph",
+          "JaggedBlockMorph",
+          "PrototypeHatBlockMorph",
+          "VariableDialogMorph"
+        ],
+        "other_files": [
+          "blocklabelfragment.js",
+          "customblockdefinition.js",
+          "global_stuff.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "cloud",
+      "stats": {
+        "name": "cloud",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": true,
+        "classes": [],
+        "other_files": [
+          "cloud.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": false,
+        "index": false
+      }
+    },
+    {
+      "name": "embroider",
+      "stats": {
+        "name": "embroider",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [],
+        "other_files": [
+          "embroider.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "extensions",
+      "stats": {
+        "name": "extensions",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": true,
+        "classes": [],
+        "other_files": [],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": false,
+        "index": false
+      }
+    },
+    {
+      "name": "FileSaver.min",
+      "stats": {
+        "name": "FileSaver.min",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [
+          "FileSaver.min"
+        ],
+        "other_files": [],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "gui",
+      "stats": {
+        "name": "gui",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [
+          "CamSnapshotDialogMorph",
+          "CostumeIconMorph",
+          "IDE_Morph",
+          "JukeboxMorph",
+          "LibraryImportDialogMorph",
+          "PaletteHandleMorph",
+          "ProjectDialogMorph",
+          "ProjectRecoveryDialogMorph",
+          "SceneAlbumMorph",
+          "SceneIconMorph",
+          "SoundIconMorph",
+          "SoundRecorderDialogMorph",
+          "SpriteIconMorph",
+          "StageHandleMorph",
+          "TurtleIconMorph",
+          "WardrobeMorph"
+        ],
+        "other_files": [
+          "global_stuff.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "lists",
+      "stats": {
+        "name": "lists",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": true,
+        "classes": [
+          "ListWatcherMorph"
+        ],
+        "other_files": [
+          "list.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": false,
+        "index": false
+      }
+    },
+    {
+      "name": "locale",
+      "stats": {
+        "name": "locale",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": true,
+        "classes": [],
+        "other_files": [
+          "localizer.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": false,
+        "index": false
+      }
+    },
+    {
+      "name": "maps",
+      "stats": {
+        "name": "maps",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [],
+        "other_files": [
+          "global_stuff.js",
+          "worldmap.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "morphic",
+      "stats": {
+        "name": "morphic",
+        "has_documentation": false,
+        "has_global_functions": true,
+        "has_global_settings": true,
+        "classes": [
+          "Animation",
+          "BlinkerMorph",
+          "BouncerMorph",
+          "BoxMorph",
+          "CircleBoxMorph",
+          "ColorPaletteMorph",
+          "ColorPickerMorph",
+          "Colors",
+          "CursorMorph",
+          "DialMorph",
+          "FrameMorph",
+          "GrayPaletteMorph",
+          "HandleMorph",
+          "HandMorph",
+          "InspectorMorph",
+          "ListMorph",
+          "MenuItemMorph",
+          "MenuMorph",
+          "Morph",
+          "MouseSensorMorph",
+          "Node",
+          "PenMorph",
+          "Point",
+          "Rectangle",
+          "ScrollFrameMorph",
+          "ShadowMorph",
+          "SliderButtonMorph",
+          "SliderMorph",
+          "SpeechBubbleMorph",
+          "StringFieldMorph",
+          "StringMorph",
+          "TextMorph",
+          "TriggerMorph",
+          "WorldMorph"
+        ],
+        "other_files": [
+          "retina_display_support.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": false,
+        "global_settings": false,
+        "index": false
+      }
+    },
+    {
+      "name": "objects",
+      "stats": {
+        "name": "objects",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [
+          "CellMorph",
+          "CostumeEditorMorph",
+          "SpriteBubbleMorph",
+          "SpriteHighlightMorph",
+          "SpriteMorph",
+          "StageBubbleMorph",
+          "StageMorph",
+          "StagePickerItemMorph",
+          "StagePickerMorph",
+          "StagePrompterMorph",
+          "WatcherMorph"
+        ],
+        "other_files": [
+          "costume.js",
+          "global_stuff.js",
+          "microphone.js",
+          "note.js",
+          "sound.js",
+          "svg_costume.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "paint",
+      "stats": {
+        "name": "paint",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [
+          "AdvancedColorPickerMorph",
+          "PaintCanvasMorph",
+          "PaintEditorMorph"
+        ],
+        "other_files": [
+          "global_stuff.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "santa",
+      "stats": {
+        "name": "santa",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [],
+        "other_files": [
+          "global_stuff.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "scenes",
+      "stats": {
+        "name": "scenes",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [],
+        "other_files": [
+          "global_stuff.js",
+          "projecct.js",
+          "scene.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "sha512",
+      "stats": {
+        "name": "sha512",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [],
+        "other_files": [
+          "sha512.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "sketch",
+      "stats": {
+        "name": "sketch",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [
+          "VectorPaintCanvasMorph"
+        ],
+        "other_files": [],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "store",
+      "stats": {
+        "name": "store",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [],
+        "other_files": [
+          "global_stuff.js",
+          "snapserializer.js",
+          "xml_serializer.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "symbols",
+      "stats": {
+        "name": "symbols",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [
+          "SymbolMorph"
+        ],
+        "other_files": [
+          "global_stuff.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "tables",
+      "stats": {
+        "name": "tables",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": true,
+        "classes": [
+          "TableCellMorph",
+          "TableFrameMorph",
+          "TableMorph"
+        ],
+        "other_files": [
+          "table.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": false,
+        "index": false
+      }
+    },
+    {
+      "name": "threads",
+      "stats": {
+        "name": "threads",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [],
+        "other_files": [
+          "context.js",
+          "global_stuff.js",
+          "inputlist.js",
+          "jscompiler.js",
+          "process.js",
+          "threadmanager.js",
+          "variable.js",
+          "variableframe.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "video",
+      "stats": {
+        "name": "video",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [],
+        "other_files": [
+          "global_stuff.js",
+          "videomotion.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "widgets",
+      "stats": {
+        "name": "widgets",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": true,
+        "classes": [
+          "AlignmentMorph",
+          "DialogBoxMorph",
+          "InputFieldMorph",
+          "PianoKeyMorph",
+          "PianoMenuMorph",
+          "PushButtonMorph",
+          "TabMorph",
+          "ToggleButtonMorph",
+          "ToggleElementMorph",
+          "ToggleMorph"
+        ],
+        "other_files": [],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": false,
+        "index": false
+      }
+    },
+    {
+      "name": "xml",
+      "stats": {
+        "name": "xml",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [],
+        "other_files": [
+          "global_stuff.js",
+          "readstream.js",
+          "xml_element.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    },
+    {
+      "name": "ypr",
+      "stats": {
+        "name": "ypr",
+        "has_documentation": false,
+        "has_global_functions": false,
+        "has_global_settings": false,
+        "classes": [],
+        "other_files": [
+          "ypr.js"
+        ],
+        "index_exists": true
+      },
+      "missing": {
+        "documentation": true,
+        "global_functions": true,
+        "global_settings": true,
+        "index": false
+      }
+    }
+  ],
+  "modules_stats": {
+    "api": {
+      "name": "api",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [],
+      "other_files": [
+        "global_stuff.js"
+      ],
+      "index_exists": true
+    },
+    "blocks": {
+      "name": "blocks",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [
+        "ADT_SlotMorph",
+        "ArgLabelMorph",
+        "ArgMorph",
+        "ArrowMorph",
+        "BlockHighlightMorph",
+        "BlockLabelMorph",
+        "BlockMorph",
+        "BlockSymbolMorph",
+        "BooleanSlotMorph",
+        "ColorSlotMorph",
+        "CommandBlockMorph",
+        "CommandSlotMorph",
+        "CommentMorph",
+        "CSlotMorph",
+        "HatBlockMorph",
+        "InputSlotMorph",
+        "InputSlotStringMorph",
+        "InputSlotTextMorph",
+        "MultiArgMorph",
+        "ReporterBlockMorph",
+        "ReporterSlotMorph",
+        "RingCommandSlotMorph",
+        "RingMorph",
+        "RingReporterSlotMorph",
+        "ScriptFocusMorph",
+        "ScriptsMorph",
+        "SyntaxElementMorph",
+        "TemplateSlotMorph",
+        "TextSlotMorph"
+      ],
+      "other_files": [
+        "functionslotmorph.js",
+        "global_stuff.js"
+      ],
+      "index_exists": true
+    },
+    "byob": {
+      "name": "byob",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [
+        "BlockDialogMorph",
+        "BlockEditorMorph",
+        "BlockExportDialogMorph",
+        "BlockImportDialogMorph",
+        "BlockInputFragmentMorph",
+        "BlockLabelFragmentMorph",
+        "BlockLabelPlaceHolderMorph",
+        "BlockRemovalDialogMorph",
+        "BlockVisibilityDialogMorph",
+        "CustomCommandBlockMorph accessing slots by their name",
+        "CustomCommandBlockMorph event",
+        "CustomCommandBlockMorph",
+        "CustomHatBlockMorph",
+        "CustomReporterBlockMorph",
+        "InputSlotDialogMorph",
+        "JaggedBlockMorph",
+        "PrototypeHatBlockMorph",
+        "VariableDialogMorph"
+      ],
+      "other_files": [
+        "blocklabelfragment.js",
+        "customblockdefinition.js",
+        "global_stuff.js"
+      ],
+      "index_exists": true
+    },
+    "cloud": {
+      "name": "cloud",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": true,
+      "classes": [],
+      "other_files": [
+        "cloud.js"
+      ],
+      "index_exists": true
+    },
+    "embroider": {
+      "name": "embroider",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [],
+      "other_files": [
+        "embroider.js"
+      ],
+      "index_exists": true
+    },
+    "extensions": {
+      "name": "extensions",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": true,
+      "classes": [],
+      "other_files": [],
+      "index_exists": true
+    },
+    "FileSaver.min": {
+      "name": "FileSaver.min",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [
+        "FileSaver.min"
+      ],
+      "other_files": [],
+      "index_exists": true
+    },
+    "gui": {
+      "name": "gui",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [
+        "CamSnapshotDialogMorph",
+        "CostumeIconMorph",
+        "IDE_Morph",
+        "JukeboxMorph",
+        "LibraryImportDialogMorph",
+        "PaletteHandleMorph",
+        "ProjectDialogMorph",
+        "ProjectRecoveryDialogMorph",
+        "SceneAlbumMorph",
+        "SceneIconMorph",
+        "SoundIconMorph",
+        "SoundRecorderDialogMorph",
+        "SpriteIconMorph",
+        "StageHandleMorph",
+        "TurtleIconMorph",
+        "WardrobeMorph"
+      ],
+      "other_files": [
+        "global_stuff.js"
+      ],
+      "index_exists": true
+    },
+    "lists": {
+      "name": "lists",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": true,
+      "classes": [
+        "ListWatcherMorph"
+      ],
+      "other_files": [
+        "list.js"
+      ],
+      "index_exists": true
+    },
+    "locale": {
+      "name": "locale",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": true,
+      "classes": [],
+      "other_files": [
+        "localizer.js"
+      ],
+      "index_exists": true
+    },
+    "maps": {
+      "name": "maps",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [],
+      "other_files": [
+        "global_stuff.js",
+        "worldmap.js"
+      ],
+      "index_exists": true
+    },
+    "morphic": {
+      "name": "morphic",
+      "has_documentation": false,
+      "has_global_functions": true,
+      "has_global_settings": true,
+      "classes": [
+        "Animation",
+        "BlinkerMorph",
+        "BouncerMorph",
+        "BoxMorph",
+        "CircleBoxMorph",
+        "ColorPaletteMorph",
+        "ColorPickerMorph",
+        "Colors",
+        "CursorMorph",
+        "DialMorph",
+        "FrameMorph",
+        "GrayPaletteMorph",
+        "HandleMorph",
+        "HandMorph",
+        "InspectorMorph",
+        "ListMorph",
+        "MenuItemMorph",
+        "MenuMorph",
+        "Morph",
+        "MouseSensorMorph",
+        "Node",
+        "PenMorph",
+        "Point",
+        "Rectangle",
+        "ScrollFrameMorph",
+        "ShadowMorph",
+        "SliderButtonMorph",
+        "SliderMorph",
+        "SpeechBubbleMorph",
+        "StringFieldMorph",
+        "StringMorph",
+        "TextMorph",
+        "TriggerMorph",
+        "WorldMorph"
+      ],
+      "other_files": [
+        "retina_display_support.js"
+      ],
+      "index_exists": true
+    },
+    "objects": {
+      "name": "objects",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [
+        "CellMorph",
+        "CostumeEditorMorph",
+        "SpriteBubbleMorph",
+        "SpriteHighlightMorph",
+        "SpriteMorph",
+        "StageBubbleMorph",
+        "StageMorph",
+        "StagePickerItemMorph",
+        "StagePickerMorph",
+        "StagePrompterMorph",
+        "WatcherMorph"
+      ],
+      "other_files": [
+        "costume.js",
+        "global_stuff.js",
+        "microphone.js",
+        "note.js",
+        "sound.js",
+        "svg_costume.js"
+      ],
+      "index_exists": true
+    },
+    "paint": {
+      "name": "paint",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [
+        "AdvancedColorPickerMorph",
+        "PaintCanvasMorph",
+        "PaintEditorMorph"
+      ],
+      "other_files": [
+        "global_stuff.js"
+      ],
+      "index_exists": true
+    },
+    "santa": {
+      "name": "santa",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [],
+      "other_files": [
+        "global_stuff.js"
+      ],
+      "index_exists": true
+    },
+    "scenes": {
+      "name": "scenes",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [],
+      "other_files": [
+        "global_stuff.js",
+        "projecct.js",
+        "scene.js"
+      ],
+      "index_exists": true
+    },
+    "sha512": {
+      "name": "sha512",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [],
+      "other_files": [
+        "sha512.js"
+      ],
+      "index_exists": true
+    },
+    "sketch": {
+      "name": "sketch",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [
+        "VectorPaintCanvasMorph"
+      ],
+      "other_files": [],
+      "index_exists": true
+    },
+    "store": {
+      "name": "store",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [],
+      "other_files": [
+        "global_stuff.js",
+        "snapserializer.js",
+        "xml_serializer.js"
+      ],
+      "index_exists": true
+    },
+    "symbols": {
+      "name": "symbols",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [
+        "SymbolMorph"
+      ],
+      "other_files": [
+        "global_stuff.js"
+      ],
+      "index_exists": true
+    },
+    "tables": {
+      "name": "tables",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": true,
+      "classes": [
+        "TableCellMorph",
+        "TableFrameMorph",
+        "TableMorph"
+      ],
+      "other_files": [
+        "table.js"
+      ],
+      "index_exists": true
+    },
+    "threads": {
+      "name": "threads",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [],
+      "other_files": [
+        "context.js",
+        "global_stuff.js",
+        "inputlist.js",
+        "jscompiler.js",
+        "process.js",
+        "threadmanager.js",
+        "variable.js",
+        "variableframe.js"
+      ],
+      "index_exists": true
+    },
+    "video": {
+      "name": "video",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [],
+      "other_files": [
+        "global_stuff.js",
+        "videomotion.js"
+      ],
+      "index_exists": true
+    },
+    "widgets": {
+      "name": "widgets",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": true,
+      "classes": [
+        "AlignmentMorph",
+        "DialogBoxMorph",
+        "InputFieldMorph",
+        "PianoKeyMorph",
+        "PianoMenuMorph",
+        "PushButtonMorph",
+        "TabMorph",
+        "ToggleButtonMorph",
+        "ToggleElementMorph",
+        "ToggleMorph"
+      ],
+      "other_files": [],
+      "index_exists": true
+    },
+    "xml": {
+      "name": "xml",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [],
+      "other_files": [
+        "global_stuff.js",
+        "readstream.js",
+        "xml_element.js"
+      ],
+      "index_exists": true
+    },
+    "ypr": {
+      "name": "ypr",
+      "has_documentation": false,
+      "has_global_functions": false,
+      "has_global_settings": false,
+      "classes": [],
+      "other_files": [
+        "ypr.js"
+      ],
+      "index_exists": true
+    }
+  },
+  "summary": {
+    "total": 26,
+    "completed": 0,
+    "incomplete": 26,
+    "completion_rate": "0.0%"
+  }
+}

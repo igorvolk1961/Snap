@@ -1,25 +1,29 @@
 // Global settings /////////////////////////////////////////////////////
+import { Point } from "./Point.js";
+import { Color } from "./Colors.js";
+import { getMinimumFontHeight } from "./global_functions.js";
+
 
 /*global window, HTMLCanvasElement, FileReader, Audio, FileList, Map*/
 
 /*jshint esversion: 11, bitwise: false*/
 
-var morphicVersion = '2026-February-21';
-var modules = {}; // keep track of additional loaded modules
-var useBlurredShadows = true;
-var ZOOM = 1;
+export let morphicVersion = '2026-February-21';
+export let modules = {}; // keep track of additional loaded modules
+export let useBlurredShadows = true;
+export let ZOOM = 1;
 
-const ZERO = new Point();
-const BLACK = new Color();
-const WHITE = new Color(255, 255, 255);
-const CLEAR = new Color(0, 0, 0, 0);
+export const ZERO = new Point();
+export const BLACK = new Color();
+export const WHITE = new Color(255, 255, 255);
+export const CLEAR = new Color(0, 0, 0, 0);
 
 Object.freeze(ZERO);
 Object.freeze(BLACK);
 Object.freeze(WHITE);
 Object.freeze(CLEAR);
 
-var standardSettings = {
+export const standardSettings = {
     minimumFontHeight: getMinimumFontHeight(), // browser settings
     globalFontFamily: '',
     menuFontName: 'sans-serif',
@@ -40,7 +44,7 @@ var standardSettings = {
     showHoles: false
 };
 
-var touchScreenSettings = {
+export const touchScreenSettings = {
     minimumFontHeight: standardSettings.minimumFontHeight,
     globalFontFamily: '',
     menuFontName: 'sans-serif',
@@ -61,7 +65,7 @@ var touchScreenSettings = {
     showHoles: false
 };
 
-var MorphicPreferences = standardSettings;
+export let MorphicPreferences = standardSettings;
 
 // first, try enabling support for retina displays - can be turned off later
 

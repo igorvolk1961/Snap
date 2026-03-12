@@ -1,0 +1,46 @@
+{
+  "llm_config": {
+    "config_list": [
+      {
+        "model": "gpt-4",
+        "api_key": "",
+        "temperature": 0.1,
+        "timeout": 600
+      }
+    ],
+    "temperature": 0.1,
+    "timeout": 600,
+    "seed": 42
+  },
+  "modularization": {
+    "src_dir": "../src",
+    "modules_dir": "../src/modules",
+    "reports_dir": "reports",
+    "logs_dir": "logs",
+    "priority_order": [
+      "morphic",
+      "objects",
+      "blocks",
+      "gui",
+      "byob",
+      "threads",
+      "lists",
+      "tables",
+      "store",
+      "xml",
+      "maps",
+      "paint",
+      "sketch",
+      "scenes",
+      "video",
+      "santa",
+      "api",
+      "cloud",
+      "extensions",
+      "locale",
+      "symbols",
+      "widgets",
+      "embroider"
+    ]
+  }
+}
