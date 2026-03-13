@@ -15,12 +15,12 @@ CustomHatBlockMorph*/
 
 modules.threads = '2026-March-02';
 
-var ThreadManager;
-var Process;
-var Context;
-var Variable;
-var VariableFrame;
-var JSCompiler;
+export let ThreadManager;
+export let Process;
+export let Context;
+export let Variable;
+export let VariableFrame;
+export let JSCompiler;
 
 const NONNUMBERS = [true, false, ''];
 
@@ -35,7 +35,7 @@ const NONNUMBERS = [true, false, ''];
     NONNUMBERS.push(String.fromCharCode(160));
 })();
 
-function snapEquals(a, b) {
+export function snapEquals(a, b) {
     // nil
     if (isNil(a) || isNil(b)) {
         return a === b;
@@ -87,7 +87,7 @@ function snapEquals(a, b) {
     return x === y;
 }
 
-function invoke(
+export function invoke(
     action, // a BlockMorph or a Context, a reified ("ringified") block
     contextArgs, // optional List of arguments for the context, or null
     receiver, // sprite or environment, optional for contexts

@@ -1,0 +1,32 @@
+{
+  "module": "lists",
+  "path": "F:\\git\\irs\\Snap\\src\\modules\\lists",
+  "files": [
+    "global_settings.js",
+    "index.js",
+    "list.js",
+    "ListWatcherMorph.js"
+  ],
+  "global_files": [
+    "global_settings.js"
+  ],
+  "global_problems": [
+    "global_settings.js: используется 'var List' вместо 'export let List'",
+    "global_settings.js: используется 'var ListWatcherMorph' вместо 'export let ListWatcherMorph'",
+    "global_settings.js: нет ни одного export, но есть var/function объявления"
+  ],
+  "index_problems": [],
+  "warnings": [],
+  "status": "fixed",
+  "timestamp": "2026-03-13T17:34:08.860020",
+  "global_vars": [
+    "List",
+    "ListWatcherMorph"
+  ],
+  "global_funcs": [],
+  "index_content": "// Index for lists\n\nexport { ListWatcherMorph } from \"./ListWatcherMorph.js\";\nexport * from \"./global_settings.js\";\n// List\nexport * from \"./list.js\";\n",
+  "fixes": [
+    "Исправлен global_settings.js: var -> export let/function"
+  ],
+  "timestamp_fixed": "2026-03-13T17:34:08.876624"
+}

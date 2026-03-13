@@ -1,0 +1,18 @@
+{
+  "module": "xml",
+  "path": "F:\\git\\irs\\Snap\\src\\modules\\xml",
+  "files": [
+    "global_stuff.js",
+    "index.js",
+    "readstream.js",
+    "xml_element.js"
+  ],
+  "classes": [],
+  "exported_classes": [],
+  "problems": [],
+  "warnings": [],
+  "status": "analyzed",
+  "timestamp": "2026-03-13T17:43:54.641019",
+  "has_index": true,
+  "index_content": "// Index for xml\n\n// Global stuff\nexport * from \"./global_stuff.js\";\n// ReadStream\nexport * from \"./readstream.js\";\n// XML_Element\nexport * from \"./xml_element.js\";\n"
+}

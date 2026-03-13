@@ -23,24 +23,24 @@ CustomBlockDefinition, exportEmbroidery, CustomHatBlockMorph, HandMorph*/
 
 modules.objects = '2026-March-09';
 
-var SpriteMorph;
-var StageMorph;
-var SpriteBubbleMorph;
-var StageBubbleMorph;
-var Costume;
-var SVG_Costume;
-var CostumeEditorMorph;
-var Sound;
-var Note;
-var Microphone;
-var CellMorph;
-var WatcherMorph;
-var StagePrompterMorph;
-var Note;
-var SpriteHighlightMorph;
-var StagePickerMorph;
-var StagePickerItemMorph;
+export let SpriteMorph;
+export let StageMorph;
+export let SpriteBubbleMorph;
+export let StageBubbleMorph;
+export let Costume;
+export let SVG_Costume;
+export let CostumeEditorMorph;
+export let Sound;
+export let Note;
+export let Microphone;
+export let CellMorph;
+export let WatcherMorph;
+export let StagePrompterMorph;
+export let Note;
+export let SpriteHighlightMorph;
+export let StagePickerMorph;
+export let StagePickerItemMorph;
 
-function isSnapObject(thing) {
+export function isSnapObject(thing) {
     return thing instanceof SpriteMorph || (thing instanceof StageMorph);
 }

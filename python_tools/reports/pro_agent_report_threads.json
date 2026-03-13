@@ -1,0 +1,48 @@
+{
+  "module": "threads",
+  "path": "F:\\git\\irs\\Snap\\src\\modules\\threads",
+  "files": [
+    "context.js",
+    "global_stuff.js",
+    "index.js",
+    "inputlist.js",
+    "jscompiler.js",
+    "process.js",
+    "threadmanager.js",
+    "variable.js",
+    "variableframe.js"
+  ],
+  "classes": [],
+  "global_stuff_problems": [
+    "global_stuff.js: используется 'var ThreadManager' вместо 'export let ThreadManager'",
+    "global_stuff.js: используется 'var Process' вместо 'export let Process'",
+    "global_stuff.js: используется 'var Context' вместо 'export let Context'",
+    "global_stuff.js: используется 'var Variable' вместо 'export let Variable'",
+    "global_stuff.js: используется 'var VariableFrame' вместо 'export let VariableFrame'",
+    "global_stuff.js: используется 'var JSCompiler' вместо 'export let JSCompiler'",
+    "global_stuff.js: функция 'snapEquals' не экспортируется",
+    "global_stuff.js: функция 'invoke' не экспортируется",
+    "global_stuff.js: нет ни одного export, но есть var/function объявления"
+  ],
+  "index_problems": [],
+  "warnings": [],
+  "status": "fixed",
+  "timestamp": "2026-03-13T16:54:16.717237",
+  "global_stuff_vars": [
+    "ThreadManager",
+    "Process",
+    "Context",
+    "Variable",
+    "VariableFrame",
+    "JSCompiler"
+  ],
+  "global_stuff_funcs": [
+    "snapEquals",
+    "invoke"
+  ],
+  "index_content": "// Index for threads\n\n// Context\nexport * from \"./context.js\";\n// Global stuff\nexport * from \"./global_stuff.js\";\n// InputList\nexport * from \"./inputlist.js\";\n// JSCompiler\nexport * from \"./jscompiler.js\";\n// Process\nexport * from \"./process.js\";\n// ThreadManager\nexport * from \"./threadmanager.js\";\n// Variable\nexport * from \"./variable.js\";\n// VariableFrame\nexport * from \"./variableframe.js\";\n",
+  "fixes": [
+    "Исправлен global_stuff.js: var -> export let/function"
+  ],
+  "timestamp_fixed": "2026-03-13T16:54:16.720168"
+}

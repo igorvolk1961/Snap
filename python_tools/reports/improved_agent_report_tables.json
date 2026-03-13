@@ -1,0 +1,31 @@
+{
+  "module": "tables",
+  "path": "F:\\git\\irs\\Snap\\src\\modules\\tables",
+  "files": [
+    "global_settings.js",
+    "index.js",
+    "table.js",
+    "TableCellMorph.js",
+    "TableFrameMorph.js",
+    "TableMorph.js"
+  ],
+  "classes": [
+    "TableCellMorph",
+    "TableFrameMorph",
+    "TableMorph"
+  ],
+  "exported_classes": [
+    "TableCellMorph",
+    "TableFrameMorph",
+    "TableMorph"
+  ],
+  "problems": [
+    "global_settings.js: нет экспортов"
+  ],
+  "warnings": [],
+  "status": "analyzed",
+  "timestamp": "2026-03-13T17:43:37.153255",
+  "has_global_settings": true,
+  "has_index": true,
+  "index_content": "// Index for tables\n\nexport { TableCellMorph } from \"./TableCellMorph.js\";\nexport { TableFrameMorph } from \"./TableFrameMorph.js\";\nexport { TableMorph } from \"./TableMorph.js\";\nexport * from \"./global_settings.js\";\n// Table\nexport * from \"./table.js\";\n"
+}

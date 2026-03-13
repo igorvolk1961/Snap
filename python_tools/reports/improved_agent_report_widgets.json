@@ -1,0 +1,51 @@
+{
+  "module": "widgets",
+  "path": "F:\\git\\irs\\Snap\\src\\modules\\widgets",
+  "files": [
+    "AlignmentMorph.js",
+    "DialogBoxMorph.js",
+    "global_settings.js",
+    "index.js",
+    "InputFieldMorph.js",
+    "PianoKeyMorph.js",
+    "PianoMenuMorph.js",
+    "PushButtonMorph.js",
+    "TabMorph.js",
+    "ToggleButtonMorph.js",
+    "ToggleElementMorph.js",
+    "ToggleMorph.js"
+  ],
+  "classes": [
+    "AlignmentMorph",
+    "DialogBoxMorph",
+    "InputFieldMorph",
+    "PianoKeyMorph",
+    "PianoMenuMorph",
+    "PushButtonMorph",
+    "TabMorph",
+    "ToggleButtonMorph",
+    "ToggleElementMorph",
+    "ToggleMorph"
+  ],
+  "exported_classes": [
+    "AlignmentMorph",
+    "DialogBoxMorph",
+    "InputFieldMorph",
+    "PianoKeyMorph",
+    "PianoMenuMorph",
+    "PushButtonMorph",
+    "TabMorph",
+    "ToggleButtonMorph",
+    "ToggleElementMorph",
+    "ToggleMorph"
+  ],
+  "problems": [
+    "global_settings.js: нет экспортов"
+  ],
+  "warnings": [],
+  "status": "analyzed",
+  "timestamp": "2026-03-13T17:44:23.831607",
+  "has_global_settings": true,
+  "has_index": true,
+  "index_content": "// Index for widgets\n\nexport { AlignmentMorph } from \"./AlignmentMorph.js\";\nexport { DialogBoxMorph } from \"./DialogBoxMorph.js\";\nexport { InputFieldMorph } from \"./InputFieldMorph.js\";\nexport { PianoKeyMorph } from \"./PianoKeyMorph.js\";\nexport { PianoMenuMorph } from \"./PianoMenuMorph.js\";\nexport { PushButtonMorph } from \"./PushButtonMorph.js\";\nexport { TabMorph } from \"./TabMorph.js\";\nexport { ToggleButtonMorph } from \"./ToggleButtonMorph.js\";\nexport { ToggleElementMorph } from \"./ToggleElementMorph.js\";\nexport { ToggleMorph } from \"./ToggleMorph.js\";\nexport * from \"./global_settings.js\";\n"
+}

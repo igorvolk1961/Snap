@@ -1,0 +1,17 @@
+{
+  "module": "maps",
+  "path": "F:\\git\\irs\\Snap\\src\\modules\\maps",
+  "files": [
+    "global_stuff.js",
+    "index.js",
+    "worldmap.js"
+  ],
+  "classes": [],
+  "exported_classes": [],
+  "problems": [],
+  "warnings": [],
+  "status": "analyzed",
+  "timestamp": "2026-03-13T17:44:41.179881",
+  "has_index": true,
+  "index_content": "// Index for maps\n\n// Global stuff\nexport * from \"./global_stuff.js\";\n// WorldMap\nexport * from \"./worldmap.js\";\n"
+}

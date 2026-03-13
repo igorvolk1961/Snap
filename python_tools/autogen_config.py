@@ -57,7 +57,7 @@ class SnapModularizationConfig:
         # Загружаем конфигурацию из файла
         self.load_config()
         
-        print(f"🤖 Используется модель: {self.config_list[0]['model']}")
+        print(f" Используется модель: {self.config_list[0]['model']}")
         print(f"   Режим: {'DeepSeek (экономный)' if use_deepseek else 'GPT-4 (мощный)'}")
     
     def load_config(self):
@@ -310,13 +310,13 @@ if __name__ == "__main__":
     }
     
     prompt = config.get_analysis_prompt("morphic", module_info)
-    print(f"\n📝 Пример промпта для анализа (оптимизированный):")
+    print(f"\n Пример промпта для анализа (оптимизированный):")
     print("-" * 60)
     print(prompt)
     print("-" * 60)
     print(f"Длина промпта: {len(prompt)} символов (~{len(prompt)//4} токенов)")
     
-    print(f"\n💡 DeepSeek ДОЛЖЕН справиться с такими промптами!")
+    print(f"\n DeepSeek ДОЛЖЕН справиться с такими промптами!")
     print(f"   - Маленький размер (~200-300 токенов)")
     print(f"   - Конкретная задача")
     print(f"   - Структурированный ответ (JSON)")

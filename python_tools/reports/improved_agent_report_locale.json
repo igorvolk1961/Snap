@@ -1,0 +1,20 @@
+{
+  "module": "locale",
+  "path": "F:\\git\\irs\\Snap\\src\\modules\\locale",
+  "files": [
+    "global_settings.js",
+    "index.js",
+    "localizer.js"
+  ],
+  "classes": [],
+  "exported_classes": [],
+  "problems": [
+    "global_settings.js: нет экспортов"
+  ],
+  "warnings": [],
+  "status": "analyzed",
+  "timestamp": "2026-03-13T17:44:31.327696",
+  "has_global_settings": true,
+  "has_index": true,
+  "index_content": "// Index for locale\n\nexport * from \"./global_settings.js\";\n// Localizer\nexport * from \"./localizer.js\";\n"
+}

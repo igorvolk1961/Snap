@@ -1,0 +1,18 @@
+{
+  "module": "store",
+  "path": "F:\\git\\irs\\Snap\\src\\modules\\store",
+  "files": [
+    "global_stuff.js",
+    "index.js",
+    "snapserializer.js",
+    "xml_serializer.js"
+  ],
+  "classes": [],
+  "exported_classes": [],
+  "problems": [],
+  "warnings": [],
+  "status": "analyzed",
+  "timestamp": "2026-03-13T17:43:46.388330",
+  "has_index": true,
+  "index_content": "// Index for store\n\n// Global stuff\nexport * from \"./global_stuff.js\";\n// SnapSerializer\nexport * from \"./snapserializer.js\";\n// XML_Serializer\nexport * from \"./xml_serializer.js\";\n"
+}

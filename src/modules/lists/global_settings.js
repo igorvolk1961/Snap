@@ -2,5 +2,5 @@
 
 modules.lists = '2026-January-19';
 
-var List;
-var ListWatcherMorph;
+export let List;
+export let ListWatcherMorph;

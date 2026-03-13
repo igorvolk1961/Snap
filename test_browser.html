@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Тест модулей Snap!</title>
+    <meta charset="utf-8">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        .test {
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .ok {
+            background-color: #d4edda;
+            border-color: #c3e6cb;
+            color: #155724;
+        }
+        .error {
+            background-color: #f8d7da;
+            border-color: #f5c6cb;
+            color: #721c24;
+        }
+        .warning {
+            background-color: #fff3cd;
+            border-color: #ffeaa7;
+            color: #856404;
+        }
+        #output {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            white-space: pre-wrap;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>Тест модулей Snap! в браузере</h1>
+    
+    <div class="test" id="test1">
+        <h3>1. Загрузка модуля morphic...</h3>
+        <p id="test1-result">Выполняется...</p>
+    </div>
+    
+    <div class="test" id="test2">
+        <h3>2. Загрузка модуля objects...</h3>
+        <p id="test2-result">Выполняется...</p>
+    </div>
+    
+    <div class="test" id="test3">
+        <h3>3. Проверка экспортов...</h3>
+        <p id="test3-result">Выполняется...</p>
+    </div>
+    
+    <div id="output">
+        Журнал тестирования:
+    </div>
+    
+    <script type="module">
+        const output = document.getElementById('output');
+        
+        function log(message) {
+            output.textContent += '\n' + message;
+            console.log(message);
+        }
+        
+        async function runTests() {
+            log('=== НАЧАЛО ТЕСТИРОВАНИЯ ===');
+            
+            // Тест 1: Загрузка morphic
+            const test1 = document.getElementById('test1');
+            const test1Result = document.getElementById('test1-result');
+            
+            try {
+                log('1. Импортируем модуль morphic...');
+                const morphic = await import('./src/modules/morphic/index.js');
+                
+                test1.classList.add('ok');
+                test1Result.textContent = 'УСПЕХ: Модуль morphic загружен';
+                log('   ✓ Модуль morphic загружен успешно');
+                
+                // Тест 2: Загрузка objects
+                const test2 = document.getElementById('test2');
+                const test2Result = document.getElementById('test2-result');
+                
+                try {
+                    log('2. Импортируем модуль objects...');
+                    const objects = await import('./src/modules/objects/index.js');
+                    
+                    test2.classList.add('ok');
+                    test2Result.textContent = 'УСПЕХ: Модуль objects загружен';
+                    log('   ✓ Модуль objects загружен успешно');
+                    
+                    // Тест 3: Проверка экспортов
+                    const test3 = document.getElementById('test3');
+                    const test3Result = document.getElementById('test3-result');
+                    
+                    log('3. Проверяем ключевые экспорты...');
+                    
+                    const morphicExports = [
+                        { name: 'Point', found: !!morphic.Point },
+                        { name: 'Color', found: !!morphic.Color || !!morphic.Colors },
+                        { name: 'Rectangle', found: !!morphic.Rectangle },
+                        { name: 'Morph', found: !!morphic.Morph }
+                    ];
+                    
+                    const objectsExports = [
+                        { name: 'SpriteMorph', found: !!objects.SpriteMorph },
+                        { name: 'StageMorph', found: !!objects.StageMorph },
+                        { name: 'WatcherMorph', found: !!objects.WatcherMorph }
+                    ];
+                    
+                    let allExportsOk = true;
+                    let exportLog = '';
+                    
+                    morphicExports.forEach(exp => {
+                        if (exp.found) {
+                            exportLog += `   ✓ morphic.${exp.name}\n`;
+                        } else {
+                            exportLog += `   ✗ morphic.${exp.name} (не найден)\n`;
+                            allExportsOk = false;
+                        }
+                    });
+                    
+                    objectsExports.forEach(exp => {
+                        if (exp.found) {
+                            exportLog += `   ✓ objects.${exp.name}\n`;
+                        } else {
+                            exportLog += `   ✗ objects.${exp.name} (не найден)\n`;
+                            allExportsOk = false;
+                        }
+                    });
+                    
+                    log('Проверенные экспорты:\n' + exportLog);
+                    
+                    if (allExportsOk) {
+                        test3.classList.add('ok');
+                        test3Result.textContent = 'УСПЕХ: Все ключевые экспорты доступны';
+                        log('   ✓ Все ключевые экспорты доступны');
+                    } else {
+                        test3.classList.add('warning');
+                        test3Result.textContent = 'ПРЕДУПРЕЖДЕНИЕ: Не все экспорты найдены';
+                        log('   ⚠ Не все экспорты найдены');
+                    }
+                    
+                    log('\n=== ТЕСТИРОВАНИЕ ЗАВЕРШЕНО ===');
+                    log('ВЫВОД: Модули morphic и objects работают в браузере!');
+                    
+                } catch (error) {
+                    test2.classList.add('error');
+                    test2Result.textContent = 'ОШИБКА: ' + error.message;
+                    log(`   ✗ Ошибка при загрузке objects: ${error.message}`);
+                }
+                
+            } catch (error) {
+                test1.classList.add('error');
+                test1Result.textContent = 'ОШИБКА: ' + error.message;
+                log(`   ✗ Ошибка при загрузке morphic: ${error.message}`);
+                
+                if (error.message.includes('CORS')) {
+                    log('   ⚠ Возможно, нужен локальный сервер (например, python -m http.server)');
+                }
+            }
+        }
+        
+        // Запускаем тесты
+        runTests();
+    </script>
+</body>
+</html>
